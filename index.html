@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+    <title>Task 3</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>Responsive Web Page</h1>
+
+<div class="container">
+
+    <div class="card">HTML</div>
+
+    <div class="card">CSS</div>
+
+    <div class="card">JavaScript</div>
+
+</div>
+
+<h2>Image Carousel</h2>
+
+<img id="slider"
+src="https://picsum.photos/id/1015/500/300"
+width="500">
+
+<br><br>
+
+<button onclick="previousImage()">
+Previous
+</button>
+
+<button onclick="nextImage()">
+Next
+</button>
+
+<h2>Weather App</h2>
+
+<input
+type="text"
+id="city"
+placeholder="Enter City">
+
+<button onclick="getWeather()">
+Search
+</button>
+
+<div id="weather"></div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
